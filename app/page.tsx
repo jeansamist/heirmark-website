@@ -14,7 +14,7 @@ import {
 } from "@/data/homepage";
 
 export const metadata: Metadata = withSocialMetadata({
-  title: "HeirMark",
+  title: { absolute: "HeirMark | Caribbean-Rooted Healing, Books & Family Legacy" },
   description: copy("The stories we inherit,"),
   alternates: { canonical: "/" },
 }, "/");
