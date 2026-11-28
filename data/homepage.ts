@@ -47,8 +47,8 @@ export const verifiedSocialLinks: { label: "Instagram" | "LinkedIn" | "YouTube" 
  { label: "Facebook", href: "https://www.facebook.com/profile.php?id=61587878037283" },
 ];
 export const legalLinks: { privacy: string | null; terms: string | null } = {
-  privacy: null,
-  terms: null,
+  privacy: "/privacy",
+  terms: "/terms",
 };
 
 // Pending destinations are intentionally null until real articles are approved.

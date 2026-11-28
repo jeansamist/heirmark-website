@@ -1,0 +1,8 @@
+.page{background:var(--surface);color:var(--primary-deep);font-family:var(--font-dm-sans-sans),sans-serif;font-size:18px;line-height:1.7;overflow-wrap:anywhere}
+.container{width:min(800px,calc(100% - 64px));margin-inline:auto;padding-block:64px 80px}
+.page h1,.page h2{font-family:var(--font-manrope),sans-serif;line-height:1.2;font-weight:800;letter-spacing:-.025em}
+.page h1{font-size:clamp(36px,5vw,56px);margin:12px 0 24px}.page h2{font-size:26px;margin:0 0 20px}
+.page p{margin:0 0 20px}.page .eyebrow{font-size:13px;letter-spacing:.12em;font-weight:700}.draft{border-left:3px solid var(--secondary);padding-left:16px;font-size:16px}
+.contents{padding:28px 0;margin-block:32px;border-block:1px solid var(--primary-soft)}.contents ol{padding-left:24px;margin:0}.contents a{display:inline-block;padding-block:7px;min-height:44px}
+.section{margin-top:40px;scroll-margin-top:160px}.page a{text-decoration:underline;text-underline-offset:4px}.page a:hover{color:var(--primary)}.page a:focus-visible{outline:3px solid var(--primary);outline-offset:4px}.related{display:flex;flex-wrap:wrap;gap:24px;border-top:1px solid var(--primary-soft);margin-top:48px;padding-top:24px}.related a{min-height:44px;padding-block:8px}
+@media(max-width:768px){.container{width:calc(100% - 40px);padding-block:36px 56px}.page{font-size:16px}.page h2{font-size:24px}.section{margin-top:32px}}
