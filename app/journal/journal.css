@@ -52,15 +52,10 @@
 .jr-text-card{max-width:850px;border-block:1px solid var(--surface-strong);padding-block:32px}
 .jr-text-card.jr-featured>a{display:block}.jr-text-card .jr-card-copy{max-width:65ch}.jr-card-author{font-weight:600}
 .jr-article{max-width:65ch}.jr-back{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:4px;margin-bottom:28px}.jr-back-end{margin-top:32px;margin-bottom:0}
-.jr-article .jr-deck{font-size:20px;line-height:1.65}.jr-byline{font-size:16px;font-weight:700;margin-bottom:36px!important}.jr-byline span,.jr-byline time{display:block;font-weight:400;margin-top:4px}
+.jr-article .jr-deck{font-size:20px;line-height:1.65}.jr-published-by{font-size:16px;margin-top:32px!important}.jr-published-by span{display:block;margin-top:4px}
 .jr-body{font-size:18px;line-height:1.65}.jr-body .jr-emphasis{font-size:clamp(22px,2.4vw,28px);line-height:1.5;color:var(--primary);margin-block:32px}
 .jr-reading{border-top:1px solid var(--surface-strong);padding-top:32px;margin-top:40px;display:grid;grid-template-columns:220px minmax(0,1fr);gap:28px;align-items:start}.jr-reading img{width:100%;height:auto}.jr-reading h2{font-size:24px;margin-bottom:16px}.jr-reading p{font-size:16px}.jr-reading a{display:inline-flex;align-items:center;gap:8px;min-height:44px;text-decoration:underline;text-underline-offset:4px}
 @media(max-width:600px){.jr-reading{grid-template-columns:minmax(0,1fr);gap:24px}.jr-reading img{max-width:200px}.jr-article .jr-deck{font-size:18px}}
 
 .jr-event-figure{width:100%;max-width:480px;margin:32px auto 40px}.jr-event-figure img{display:block;width:100%;height:auto}.jr-event-figure figcaption{font-size:14px;line-height:1.6;margin-top:12px}.jr-event-figure figcaption span{display:block;margin-top:4px}.jr-portrait-card .jr-photo{aspect-ratio:3/4;max-width:420px;width:100%;justify-self:center}.jr-portrait-card .jr-photo img{object-fit:contain}.jr-portrait-card.jr-featured>a{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:center}.jr-portrait-card .jr-card-copy{padding-block:20px}
 @media(max-width:768px){.jr-portrait-card.jr-featured>a{grid-template-columns:minmax(0,1fr)}.jr-portrait-card .jr-photo{max-width:360px}.jr-portrait-card .jr-card-copy{padding:0}.jr-event-figure{margin-block:28px 32px}}
-
-/* Keep the lead photograph, caption and byline on the same reading edge. */
-.jr-article > .jr-event-figure:first-of-type{margin-bottom:20px}
-.jr-article > .jr-event-figure + .jr-byline{width:100%;max-width:480px;margin-inline:auto}
-
