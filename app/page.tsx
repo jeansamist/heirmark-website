@@ -380,7 +380,7 @@ export default async function Home({
         >
           <div className="hm-section-top">
             <h2 id="journal-title">Latest From HeirMark</h2>
-            <Link className="hm-text-link" href="/journal">
+            <Link className="hm-text-link hm-stories-link-top" href="/journal">
               View All Stories <span aria-hidden="true">↗</span>
             </Link>
           </div>
@@ -420,6 +420,9 @@ export default async function Home({
               </Link>
             ))}
           </div>
+          <Link className="hm-text-link hm-stories-link-bottom" href="/journal">
+            View All Stories <span aria-hidden="true">↗</span>
+          </Link>
         </section>
         <section className="hm-invitation hm-section">
           <div className="hm-container" data-reveal>

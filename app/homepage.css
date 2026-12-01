@@ -1958,3 +1958,6 @@ body {
 
 /* Audit HM-02: retain the approved gold surface with accessible CTA text. */
 .hm-invitation .hm-button-secondary:not(:hover) { color: var(--primary-deep); }
+
+.hm-journal .hm-stories-link-bottom{display:none}
+@media(max-width:768px){.hm-journal .hm-stories-link-top{display:none}.hm-journal .hm-stories-link-bottom{display:inline-flex;margin-top:24px;min-height:44px;align-items:center}}

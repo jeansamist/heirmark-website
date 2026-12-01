@@ -5,7 +5,7 @@ export const caregiversStory: JournalStory = {
   "title": "Making Space for the Caregiver’s Story",
   "category": "Family Caregiving",
   "summary": "A reflection on Caribbean family caregiving, the grief that can come with it, and what changes when families make room to talk.",
-  "deck": "After an AARP Virgin Islands CAREversation, Dr. Muria Nisbett reflects on what Caribbean family caregivers carry and how families can share the work of caring.",
+  "deck": "After an AARP Virgin Islands conversation, Dr. Muria Nisbett reflects on what Caribbean family caregivers carry and how families can share the work of caring.",
   "metaDescription": "Dr. Muria Nisbett reflects on Caribbean family caregiving, the grief of watching a parent change, and how families can share responsibility.",
   "author": "Dr. Muria Nisbett, DBA",
   "authorRole": "Founder and CEO of The HeirMark Framework",
@@ -18,7 +18,7 @@ export const caregiversStory: JournalStory = {
     {
       "type": "paragraph",
       "content": [
-        "On November 21, I had the honor of joining AARP Virgin Islands for a CAREversation about caregiving, family, and the experiences that often go unspoken."
+        "On November 21, I had the honor of joining AARP Virgin Islands for a conversation about caregiving, family, and the experiences that often go unspoken."
       ]
     },
     {
@@ -72,7 +72,7 @@ export const caregiversStory: JournalStory = {
       "alt": "Grieving a Parent Who Is Still Alive displayed alongside AARP Virgin Islands family caregiver resource guides.",
       "width": 768,
       "height": 1024,
-      "caption": "Caregiving resources and Grieving a Parent Who Is Still Alive at the CAREversation.",
+      "caption": "Caregiving resources and Grieving a Parent Who Is Still Alive at the conversation.",
       "credit": "Photo provided by HeirMark."
     },
     {
@@ -84,7 +84,7 @@ export const caregiversStory: JournalStory = {
     {
       "type": "paragraph",
       "content": [
-        "Thank you to AARP Virgin Islands and everyone who joined us for this meaningful CAREversation. Let’s keep talking about caregiving, grief, and the ways families can care for one another."
+        "Thank you to AARP Virgin Islands and everyone who joined us for this meaningful conversation. Let’s keep talking about caregiving, grief, and the ways families can care for one another."
       ]
     }
   ],
@@ -94,7 +94,7 @@ export const caregiversStory: JournalStory = {
   },
   "imageWidth": 1086,
   "imageHeight": 1448,
-  "imageCaption": "Dr. Muria Nisbett at the AARP Virgin Islands CAREversation.",
+  "imageCaption": "Dr. Muria Nisbett at the AARP Virgin Islands conversation.",
   "imageCredit": "Photo provided by HeirMark.",
   "authorId": "muria-nisbett"
 };

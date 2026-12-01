@@ -59,3 +59,8 @@
 
 .jr-event-figure{width:100%;max-width:480px;margin:32px auto 40px}.jr-event-figure img{display:block;width:100%;height:auto}.jr-event-figure figcaption{font-size:14px;line-height:1.6;margin-top:12px}.jr-event-figure figcaption span{display:block;margin-top:4px}.jr-portrait-card .jr-photo{aspect-ratio:3/4;max-width:420px;width:100%;justify-self:center}.jr-portrait-card .jr-photo img{object-fit:contain}.jr-portrait-card.jr-featured>a{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:center}.jr-portrait-card .jr-card-copy{padding-block:20px}
 @media(max-width:768px){.jr-portrait-card.jr-featured>a{grid-template-columns:minmax(0,1fr)}.jr-portrait-card .jr-photo{max-width:360px}.jr-portrait-card .jr-card-copy{padding:0}.jr-event-figure{margin-block:28px 32px}}
+
+/* Keep the lead photograph, caption and byline on the same reading edge. */
+.jr-article > .jr-event-figure:first-of-type{margin-bottom:20px}
+.jr-article > .jr-event-figure + .jr-byline{width:100%;max-width:480px;margin-inline:auto}
+
