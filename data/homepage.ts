@@ -18,7 +18,7 @@ export const publication: {
   availability: "available",
 };
 export const partnerLogos: {
-  name: "DRCVI" | "AARP";
+  name: "DRCVI";
   src: string;
   alt: string;
   width: number;
@@ -30,13 +30,6 @@ export const partnerLogos: {
     alt: "Disability Rights Center of the Virgin Islands logo",
     width: 678,
     height: 353,
-  },
-  {
-    name: "AARP",
-    src: "/aarp-virgin-islands-logo.webp",
-    alt: "AARP The Virgin Islands logo",
-    width: 900,
-    height: 351,
   },
 ];
 // Official URLs restored from the repository's original Footer.tsx.
